@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"3b58cb0c3f95db57","type":"group","x":-560,"y":160,"width":1500,"height":780,"color":"6","label":"回復薬"},
+		{"id":"099628ab4bfd53a4","type":"file","file":"00_SBG/07_ライブラリ/画像素材/チーム強化画面.png","x":-520,"y":261,"width":440,"height":248},
+		{"id":"7691a5922552b9f3","type":"file","file":"00_SBG/07_ライブラリ/画像素材/ルート進行画面.png","x":-40,"y":260,"width":444,"height":250},
+		{"id":"74273db453f15d27","type":"file","file":"00_SBG/07_ライブラリ/画像素材/回復ウィンドウ.png","x":460,"y":260,"width":444,"height":250},
+		{"id":"15848349182ba5ea","type":"text","text":"ルート進入時に、回復カプセルを回復薬に変換し獲得：\n回復カプセル所持数＝回復薬の獲得数","x":-19,"y":558,"width":403,"height":83},
+		{"id":"0f7559d9bcfdb5f0","type":"text","text":"回復カプセル所持数：\n初期は3つ、固定数、Lv上昇で増加","x":-501,"y":560,"width":403,"height":83},
+		{"id":"b9e70888aed78d5a","type":"text","text":"設定案：\n回復カプセルはエネルギーチャージしないと使えず、\n使用すると自然治癒力を活性化させて回復可能で、\n回復対象者の意識がないと効果発揮できない為、\n瀕死状態のキャラには使用不可。","x":-19,"y":661,"width":403,"height":160},
+		{"id":"dbf49cf672bc3d34","type":"text","text":"回復薬はゲート内でのみ使用可能：\n報酬結果画面で回復薬はリセットされる","x":481,"y":560,"width":403,"height":83}
+	],
+	"edges":[
+		{"id":"a2610325f06c1b5a","fromNode":"099628ab4bfd53a4","fromSide":"right","toNode":"7691a5922552b9f3","toSide":"left"},
+		{"id":"475639e74235ab4e","fromNode":"7691a5922552b9f3","fromSide":"right","toNode":"74273db453f15d27","toSide":"left"}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

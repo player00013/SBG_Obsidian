@@ -28,55 +28,27 @@
             }
           },
           {
-            "id": "ef4c1ace986259e1",
+            "id": "228be6f1b8f0eafc",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "kanban",
               "state": {
-                "file": "00_SBG/04_仕様書/A_プロト版/16_SelectGalleryCharacterScene.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
+                "file": "00_SBG/02_タスク管理/タスクボード.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false
+                  ]
                 }
               },
-              "icon": "lucide-file",
-              "title": "16_SelectGalleryCharacterScene"
-            }
-          },
-          {
-            "id": "349c3968406a8e89",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_SBG/04_仕様書/A_プロト版/16_SelectGalleryCharacterScene_Planner.md",
-                "mode": "preview",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "16_SelectGalleryCharacterScene_Planner"
+              "icon": "lucide-trello",
+              "title": "タスクボード"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -268,63 +240,137 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "349c3968406a8e89",
+  "floating": {
+    "id": "58682888a4f1a348",
+    "type": "floating",
+    "children": [
+      {
+        "id": "a74e2729af17da76",
+        "type": "window",
+        "children": [
+          {
+            "id": "211fd22ae76c94cc",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "5cd7ddf3a615d2ed",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
+                    "mode": "preview",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "メッセテンプレ"
+                }
+              },
+              {
+                "id": "fab24ba012b1297d",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
+                    "mode": "source",
+                    "source": false,
+                    "backlinks": true,
+                    "backlinkOpts": {
+                      "collapseAll": false,
+                      "extraContext": false,
+                      "sortOrder": "alphabetical",
+                      "showSearch": false,
+                      "searchQuery": "",
+                      "backlinkCollapsed": false,
+                      "unlinkedCollapsed": true
+                    }
+                  },
+                  "icon": "lucide-file",
+                  "title": "キャラクター画面ボード"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 100,
+        "y": -1091,
+        "width": 1920,
+        "height": 1080,
+        "maximize": true,
+        "zoom": 0
+      }
+    ]
+  },
+  "active": "228be6f1b8f0eafc",
   "lastOpenFiles": [
-    "00_SBG/07_ライブラリ/データ検索/ゲート画面ボード.md",
-    "00_SBG/04_仕様書/A_プロト版/16_SelectGalleryCharacterScene_Planner.md",
-    "00_SBG/07_ライブラリ/外部資料/ppt8DB9.tmp",
     "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071608.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071602.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071555.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071549.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071542.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071535.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071530.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071238.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071231.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261022071224.png",
-    "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
-    "00_SBG/04_仕様書/A_プロト版/16_SelectGalleryCharacterScene.md",
-    "00_SBG/04_仕様書/A_プロト版/15_SelectGalleryScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/14_GatePowerUpScene.md_Planner .md",
-    "00_SBG/04_仕様書/A_プロト版/13_DefenseMenuScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/12_NovelScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/10_SelectChapterScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/09_SelectScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/08_MissionScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/05_HomeMenuScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/03_HomeScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/02_LoadScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/01_Start_Planner.md",
-    "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
-    "00_SBG/07_ライブラリ/データ検索/回想画面ボード.md",
     "00_SBG/02_タスク管理/タスクボード.md",
-    "00_SBG/07_ライブラリ/外部資料/ppt65AA.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt5579.tmp",
-    "00_SBG/04_仕様書/A_プロト版/14_GatePowerUpScene.md_Planner.md",
-    "00_SBG/07_ライブラリ/マニュアル/Obsidianマニュアル_Ver.20261020.md",
-    "00_SBG/07_ライブラリ/データ検索/ロード＆ホーム画面ボード.md",
-    "00_SBG/02_タスク管理/タスクチケット/チェック後修正.md",
-    "00_SBG/07_ライブラリ/マニュアル",
-    "00_SBG/07_ライブラリ/外部資料/ppt8482.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt4829.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt5D76.tmp",
+    "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
+    "00_SBG/07_ライブラリ/外部資料/~$SBG.pptx",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220637.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220628.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220620.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220613.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261220213608.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261220213603.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261220212716.png",
+    "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103853.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103846.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103840.png",
+    "00_SBG/02_タスク管理/タスクチケット/シナリオ画面改良.md",
+    "00_SBG/02_タスク管理/タスクチケット/プロト版UI.md",
+    "00_SBG/07_ライブラリ/データ検索/ゲート画面ボード.md",
+    "00_SBG/04_仕様書/A_プロト版/30_WeaponCraftRecycleScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/29_WeaponCraftResultScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/28_WeaponCraftEffectScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/02_LoadScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/03_HomeScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/01_Start_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/01_Start.md",
+    "00_SBG/04_仕様書/A_プロト版/00_SystemScene_Planner.md",
     "00_SBG/07_ライブラリ/データ検索/武器製造画面.md",
-    "00_SBG/07_ライブラリ/外部資料/ppt1B6A.tmp",
-    "00_SBG/07_ライブラリ/外部資料/pptA275.tmp",
-    "00_SBG/01_はじめに/プラグイン一覧.md",
-    "00_SBG/02_タスク管理/タスクチケット/限界突破系システム追加.md",
+    "00_SBG/07_ライブラリ/外部資料/pptE615.tmp",
+    "00_SBG/04_仕様書/A_プロト版/27_WeaponCraftScene_Planner.md",
+    "00_SBG/07_ライブラリ/外部資料/pptA917.tmp",
+    "00_SBG/07_ライブラリ/外部資料/ppt81AA.tmp",
+    "00_SBG/04_仕様書/A_プロト版/26_WeaponCraftMenuScene_Planner.md",
+    "00_SBG/02_タスク管理/タスクチケット/118.md",
+    "00_SBG/04_仕様書/A_プロト版/25_PartyEditScene_Planner.md",
+    "00_SBG/07_ライブラリ/外部資料/pptEEC4.tmp",
+    "00_SBG/07_ライブラリ/外部資料/ppt75B3.tmp",
+    "00_SBG/07_ライブラリ/外部資料/ppt3E9A.tmp",
+    "00_SBG/07_ライブラリ/データ検索/DataBase.base",
+    "00_SBG/04_仕様書/A_プロト版/24_RewardResultScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/23_BattleResultScene_Planner.md",
+    "00_SBG/07_ライブラリ/外部資料/ppt6B7.tmp",
+    "00_SBG/04_仕様書/A_プロト版/22_CharacterEnhanceScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/21_CharacterScene_Planner.md",
+    "00_SBG/07_ライブラリ/データ検索/ロード＆ホーム画面ボード.md",
+    "00_SBG/07_ライブラリ/外部資料/ppt2752.tmp",
+    "00_SBG/06_発想広場/キャンバス/ホワイトボード_Player013.canvas",
     "00_SBG/06_発想広場/キャンバス/ホワイトボード_無題.canvas",
     "00_SBG/01_はじめに/★クイックアクセス.canvas",
-    "00_SBG/07_ライブラリ/外部資料/~$SBG.pptx",
     "00_SBG/06_発想広場/キャンバス/無題のファイル 1.canvas",
     "00_SBG/06_発想広場/キャンバス/無題のファイル.canvas",
     "00_DeskWars/01_はじめに/★クイックアクセス.canvas",
     "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas",
     "00_DeskWars/06_発想広場/キャンバス/無題のファイル 1.canvas",
     "00_DeskWars/06_発想広場/キャンバス/ホワイトボード_無題.canvas",
-    "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas",
-    "00_DeskWars/06_発想広場/キャンバス/無題のファイル 1.canvas"
+    "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas"
   ]
 }
