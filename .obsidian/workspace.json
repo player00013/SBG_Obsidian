@@ -31,20 +31,26 @@
             "id": "228be6f1b8f0eafc",
             "type": "leaf",
             "state": {
-              "type": "kanban",
+              "type": "markdown",
               "state": {
-                "file": "00_SBG/02_タスク管理/タスクボード.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false
-                  ]
+                "file": "00_SBG/04_仕様書/A_プロト版/31_BrothelScene_Planner.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
                 }
               },
-              "icon": "lucide-trello",
-              "title": "タスクボード"
+              "icon": "lucide-file",
+              "title": "31_BrothelScene_Planner"
             }
           }
         ],
@@ -317,10 +323,13 @@
   },
   "active": "228be6f1b8f0eafc",
   "lastOpenFiles": [
-    "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
-    "00_SBG/02_タスク管理/タスクボード.md",
     "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
+    "00_SBG/04_仕様書/A_プロト版/31_BrothelScene_Planner.md",
+    "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
     "00_SBG/07_ライブラリ/外部資料/~$SBG.pptx",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261224000006.png",
+    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261224000000.png",
+    "00_SBG/02_タスク管理/タスクボード.md",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220637.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220628.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220620.png",
@@ -330,8 +339,6 @@
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261220212716.png",
     "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103853.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103846.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261215103840.png",
     "00_SBG/02_タスク管理/タスクチケット/シナリオ画面改良.md",
     "00_SBG/02_タスク管理/タスクチケット/プロト版UI.md",
     "00_SBG/07_ライブラリ/データ検索/ゲート画面ボード.md",
