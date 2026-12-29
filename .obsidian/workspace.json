@@ -245,8 +245,7 @@
       "audio-recorder:録音の開始/停止": false,
       "zk-prefixer:新規ユニークノートの作成": false,
       "workspaces:ワークスペースレイアウトを管理": false,
-      "obsidian-git:Open Git source control": false,
-      "obsidian-kanban:Create new board": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "fbfe127822b33ed2",
