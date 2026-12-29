@@ -13,8 +13,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_SBG/02_タスク管理/タスクチケット/118.md",
-                "mode": "source",
+                "file": "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
+                "mode": "preview",
                 "source": false,
                 "backlinks": null,
                 "propertiesDisplay": null,
@@ -30,7 +30,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "118"
+              "title": "メッセテンプレ"
             }
           },
           {
@@ -251,6 +251,11 @@
   },
   "active": "fbfe127822b33ed2",
   "lastOpenFiles": [
+    "00_SBG/07_ライブラリ/テンプレ/タスクチケットテンプレート.md",
+    "00_SBG/07_ライブラリ/テンプレ/デイリーテンプレート.md",
+    "00_SBG/04_仕様書/A_プロト版/32_BrothelEnhanceScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/03_HomeScene_Planner 1.md",
+    "00_SBG/02_タスク管理/タスクチケット/118.md",
     "00_SBG/02_タスク管理/タスクボード.md",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092650.png",
     "00_SBG/04_仕様書/A_プロト版/08_MissionScene_Planner.md",
@@ -275,7 +280,6 @@
     "00_SBG/02_タスク管理/タスクチケット/プロト版UI.md",
     "00_SBG/02_タスク管理/タスクチケット/チェック後修正.md",
     "00_SBG/02_タスク管理/タスクチケット/シナリオ画面改良.md",
-    "00_SBG/02_タスク管理/タスクチケット/118.md",
     "00_SBG/02_タスク管理/タスクチケット/限界突破系システム追加.md",
     "00_SBG/02_タスク管理/タスクチケット/微調整.md",
     "00_SBG/04_仕様書/A_プロト版/10_SelectChapterScene_Planner.md",
@@ -289,9 +293,6 @@
     "00_SBG/02_タスク管理/タスクチケット/仕様書進捗.md",
     "00_SBG/07_ライブラリ/画像素材/画面ボード.md",
     "00_SBG/07_ライブラリ/外部資料/ホーム画面UI素材用.pptx",
-    "00_SBG/07_ライブラリ/データ検索/武器製造画面.md",
-    "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
-    "00_SBG/07_ライブラリ/データ検索/回想画面ボード.md",
     "00_SBG/07_ライブラリ/データ検索/DataBase.base",
     "00_SBG/07_ライブラリ/プロジェクトデータ/Program_Prototype_v0.8_2026-08-17_KAI/saika_Data/sharedassets2.assets",
     "00_SBG/07_ライブラリ/プロジェクトデータ/Program_Prototype_v0.8_2026-08-17_KAI/saika_Data/sharedassets1.assets.resS",
