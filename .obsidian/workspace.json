@@ -8,32 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "3a18df1656d419cd",
-            "type": "leaf",
-            "state": {
-              "type": "kanban",
-              "state": {
-                "file": "00_SBG/02_タスク管理/タスクボード.md",
-                "kanbanViewState": {
-                  "kanban-plugin": "board",
-                  "list-collapse": [
-                    false,
-                    false,
-                    false
-                  ]
-                }
-              },
-              "icon": "lucide-trello",
-              "title": "タスクボード"
-            }
-          },
-          {
-            "id": "228be6f1b8f0eafc",
+            "id": "fbfe127822b33ed2",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_SBG/07_ライブラリ/データ検索/ロード＆ホーム画面ボード.md",
+                "file": "00_SBG/02_タスク管理/タスクチケット/118.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -50,21 +30,19 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "ロード＆ホーム画面ボード"
+              "title": "118"
             }
           },
           {
-            "id": "52510644bbb75bd0",
+            "id": "4ff1be9300662751",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
+                "file": "00_SBG/02_タスク管理/タスクチケット/限界突破系システム追加.md",
                 "mode": "source",
                 "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null,
+                "backlinks": true,
                 "backlinkOpts": {
                   "collapseAll": false,
                   "extraContext": false,
@@ -76,11 +54,10 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "メッセテンプレ"
+              "title": "限界突破系システム追加"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -217,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_SBG/07_ライブラリ/データ検索/武器製造画面.md",
+                "file": "00_SBG/02_タスク管理/タスクチケット/スタート画面プロト版.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -272,63 +249,62 @@
       "obsidian-kanban:Create new board": false
     }
   },
-  "active": "7cf9bc22a02b3902",
+  "active": "fbfe127822b33ed2",
   "lastOpenFiles": [
-    "00_SBG/07_ライブラリ/外部資料/ppt5DFC.tmp",
-    "00_SBG/07_ライブラリ/データ検索/ロード＆ホーム画面ボード.md",
+    "00_SBG/02_タスク管理/タスクボード.md",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092650.png",
+    "00_SBG/04_仕様書/A_プロト版/08_MissionScene_Planner.md",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092644.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092638.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092632.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261228092627.png",
-    "00_SBG/04_仕様書/A_プロト版/31_BrothelScene_Planner.md",
-    "00_SBG/07_ライブラリ/外部資料/ppt23B8.tmp",
-    "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
-    "00_SBG/07_ライブラリ/外部資料/ppt55F3.tmp",
-    "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
+    "00_SBG/07_ライブラリ/外部資料/SBG.pptx",
+    "00_SBG/07_ライブラリ/画像素材/回復ウィンドウ.png",
+    "00_SBG/07_ライブラリ/画像素材/ルート進行画面.png",
+    "00_SBG/07_ライブラリ/画像素材/チーム強化画面.png",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261227212502.png",
-    "00_SBG/07_ライブラリ/外部資料/~$SBG.pptx",
     "00_SBG/07_ライブラリ/画像素材/Pasted image 20261224000006.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261224000000.png",
-    "00_SBG/02_タスク管理/タスクボード.md",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220637.png",
-    "00_SBG/07_ライブラリ/画像素材/Pasted image 20261222220628.png",
-    "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
-    "00_SBG/02_タスク管理/タスクチケット/シナリオ画面改良.md",
-    "00_SBG/02_タスク管理/タスクチケット/プロト版UI.md",
-    "00_SBG/07_ライブラリ/データ検索/ゲート画面ボード.md",
-    "00_SBG/04_仕様書/A_プロト版/30_WeaponCraftRecycleScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/29_WeaponCraftResultScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/28_WeaponCraftEffectScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/02_LoadScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/03_HomeScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/01_Start_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/01_Start.md",
+    "00_SBG/07_ライブラリ/外部資料/~$SBG.pptx",
+    "00_SBG/07_ライブラリ/マニュアル/Obsidianマニュアル_Ver.20261020.md",
+    "00_SBG/07_ライブラリ/マニュアル",
+    "00_SBG/04_仕様書/A_プロト版/14_GatePowerUpScene.md_Planner .md",
+    "00_SBG/04_仕様書/A_プロト版/13_DefenseMenuScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/12_NovelScene_Planner.md",
     "00_SBG/04_仕様書/A_プロト版/00_SystemScene_Planner.md",
-    "00_SBG/07_ライブラリ/データ検索/武器製造画面.md",
-    "00_SBG/07_ライブラリ/外部資料/pptE615.tmp",
-    "00_SBG/04_仕様書/A_プロト版/27_WeaponCraftScene_Planner.md",
-    "00_SBG/07_ライブラリ/外部資料/pptA917.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt81AA.tmp",
-    "00_SBG/04_仕様書/A_プロト版/26_WeaponCraftMenuScene_Planner.md",
+    "00_SBG/02_タスク管理/タスクチケット/戻り.md",
+    "00_SBG/02_タスク管理/タスクチケット/プロト版UI.md",
+    "00_SBG/02_タスク管理/タスクチケット/チェック後修正.md",
+    "00_SBG/02_タスク管理/タスクチケット/シナリオ画面改良.md",
     "00_SBG/02_タスク管理/タスクチケット/118.md",
-    "00_SBG/04_仕様書/A_プロト版/25_PartyEditScene_Planner.md",
-    "00_SBG/07_ライブラリ/外部資料/pptEEC4.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt75B3.tmp",
-    "00_SBG/07_ライブラリ/外部資料/ppt3E9A.tmp",
+    "00_SBG/02_タスク管理/タスクチケット/限界突破系システム追加.md",
+    "00_SBG/02_タスク管理/タスクチケット/微調整.md",
+    "00_SBG/04_仕様書/A_プロト版/10_SelectChapterScene_Planner.md",
+    "00_SBG/04_仕様書/A_プロト版/09_SelectScene_Planner.md",
+    "00_SBG/07_ライブラリ/データ検索/ゲート画面ボード.md",
+    "00_SBG/07_ライブラリ/画像素材/立ち絵",
+    "00_SBG/07_ライブラリ/外部資料/SBG [自動保存済み].pptx",
+    "00_SBG/07_ライブラリ/データ検索/キャラクター画面ボード.md",
+    "00_SBG/07_ライブラリ/テンプレ/メッセテンプレ.md",
+    "00_SBG/04_仕様書/A_プロト版/05_HomeMenuScene_Planner.md",
+    "00_SBG/02_タスク管理/タスクチケット/仕様書進捗.md",
+    "00_SBG/07_ライブラリ/画像素材/画面ボード.md",
+    "00_SBG/07_ライブラリ/外部資料/ホーム画面UI素材用.pptx",
+    "00_SBG/07_ライブラリ/データ検索/武器製造画面.md",
+    "00_SBG/07_ライブラリ/データ検索/娼館画面.md",
+    "00_SBG/07_ライブラリ/データ検索/回想画面ボード.md",
     "00_SBG/07_ライブラリ/データ検索/DataBase.base",
-    "00_SBG/04_仕様書/A_プロト版/24_RewardResultScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/23_BattleResultScene_Planner.md",
-    "00_SBG/04_仕様書/A_プロト版/22_CharacterEnhanceScene_Planner.md",
-    "00_SBG/06_発想広場/キャンバス/ホワイトボード_Player013.canvas",
-    "00_SBG/06_発想広場/キャンバス/ホワイトボード_無題.canvas",
+    "00_SBG/07_ライブラリ/プロジェクトデータ/Program_Prototype_v0.8_2026-08-17_KAI/saika_Data/sharedassets2.assets",
+    "00_SBG/07_ライブラリ/プロジェクトデータ/Program_Prototype_v0.8_2026-08-17_KAI/saika_Data/sharedassets1.assets.resS",
+    "00_SBG/07_ライブラリ/プロジェクトデータ/Program_Prototype_v0.8_2026-08-17_KAI/saika_Data/sharedassets1.assets",
     "00_SBG/01_はじめに/★クイックアクセス.canvas",
-    "00_SBG/06_発想広場/キャンバス/無題のファイル 1.canvas",
     "00_SBG/06_発想広場/キャンバス/無題のファイル.canvas",
+    "00_SBG/06_発想広場/キャンバス/無題のファイル 1.canvas",
+    "00_SBG/06_発想広場/キャンバス/ホワイトボード_無題.canvas",
     "00_DeskWars/01_はじめに/★クイックアクセス.canvas",
     "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas",
     "00_DeskWars/06_発想広場/キャンバス/無題のファイル 1.canvas",
     "00_DeskWars/06_発想広場/キャンバス/ホワイトボード_無題.canvas",
-    "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas"
+    "00_DeskWars/06_発想広場/キャンバス/無題のファイル.canvas",
+    "00_DeskWars/06_発想広場/キャンバス/無題のファイル 1.canvas"
   ]
 }
